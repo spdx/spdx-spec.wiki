@@ -1,6 +1,6 @@
 This WIKI will be used for managing updates to the SPDX specification.
 
-If you have enhancements you want to see,  please open an issue.
+If you have enhancements you want to see,  please open an [issue](https://github.com/spdx/spdx-spec/issues).
 
 Status:
 
