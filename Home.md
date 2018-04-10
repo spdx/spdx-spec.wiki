@@ -13,8 +13,8 @@ target schedule:
 * final version: 2018-09-30
 
 Content review: 
-* 20180410 - Focus on License Expressions:  issues: [#49](https://github.com/spdx/spdx-spec/issues/49), [#45](https://github.com/spdx/spdx-spec/issues/45),[#44](https://github.com/spdx/spdx-spec/issues/44),[#60](https://github.com/spdx/spdx-spec/issues/60),[#80](https://github.com/spdx/spdx-spec/issues/80)
-* 20180417 - TBD if quorum
-* 20180424 - issues:  
+* 20180410 - Focus on License Expressions:  issues: [#49](https://github.com/spdx/spdx-spec/issues/49), [#45](https://github.com/spdx/spdx-spec/issues/45),[#44](https://github.com/spdx/spdx-spec/issues/44),[#60](https://github.com/spdx/spdx-spec/issues/60)
+* 20180417 - No meeting
+* 20180424 - issues: [#80](https://github.com/spdx/spdx-spec/issues/80)
 
 
