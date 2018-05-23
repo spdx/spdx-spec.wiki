@@ -19,9 +19,14 @@ target schedule:
 * final version: 2018-09-30
 
 Content review: 
-* 20180508 - Continue discussion on issue: [#35](https://github.com/spdx/spdx-spec/issues/35) ( extending attribution )
+
+* 20180529: TBD
+
 
 Historical Meetings
+* 20180522 - Extend attribution to licenses:
+* 20180515 - Continue discussion on attribution: [notes from call] (https://wiki.spdx.org/view/Technical_Team/Minutes/2018-05-18)
+* 20180508 - Continue discussion on issue: [#35](https://github.com/spdx/spdx-spec/issues/35) ( extending attribution )
 * 20180501 - issue: [#35](https://github.com/spdx/spdx-spec/issues/35) - [notes from call] (https://docs.google.com/document/d/1-rQCrJlu1GGmYFXFu17dxKbYlrMqVTwZwdYJNStPK-o/edit)
 * 20180424 - issues: [#80](https://github.com/spdx/spdx-spec/issues/80) - [notes from call](https://docs.google.com/document/d/1ZbEMDPHKmnWisf1d0v2Sp2AzTuxZB7E3D5hhur9bWUs/edit)
 * 20180417 - No meeting
