@@ -4,8 +4,8 @@ If you have enhancements you want to see,  please open an [issue](https://github
 Weekly meetings are held on Tuesdays at **17:00 UTC** (and best guess for local time - 10:00AM PDT, 11:00 MDT, 12:00PM CDT, 1:00PM EDT,  18:00 WAT, 19:00 CEST).
 
 `Screen share: http://uberconference.com/SPDXTeam`
-`Optional dial in number: +1-415-881-1586`
-`No PIN needed`
+
+`Optional dial in number: +1-415-881-1586`  `No PIN needed`
 
 
 Status:
