@@ -10,6 +10,12 @@ Weekly meetings are held on Tuesdays at **17:00 UTC** (and best guess for local 
 
 Status:
 
+## SPDX 3.1
+
+Under development.
+
+First release candidate available at https://spdx.github.io/spdx-spec/v3.1-RC1/
+
 ## SPDX 3.0
 
 Available at https://spdx.github.io/spdx-spec/v3.0/
